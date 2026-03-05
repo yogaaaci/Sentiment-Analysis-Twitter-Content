@@ -194,17 +194,7 @@ A bar chart is used to compare the final performance of:
 - XGBoost
 - LSTM
 - BiLSTM
-
----
-
-### Confusion Matrix
-
-Confusion matrices are generated for each model to analyze:
-
-- Correct predictions
-- Misclassified samples
-- Class-level performance
-
+ Class-level performance
 ---
 
 # Conclusion
